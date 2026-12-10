@@ -90,7 +90,7 @@ export const PROJECTS: Project[] = [
     kind: 'Graduate project — Agentic tooling',
     shortKind: 'Agentic tooling',
     year: '2026',
-    line: 'An agentic tool framework developed with practitioners inside a working AEC practice. Across three tools, correction moved upstream: from revising the output, to steering the process, to declaring intent at the outset.',
+    line: 'An agentic tool framework developed in industry with practitioners from diverging workflows. It applies shared mental model theory to explore practitioner agency as complex workflows become further automated.',
     tools: 'Grasshopper, Rhino, BIM, LLM orchestration, Python, React',
     context: 'Graduate project',
     lockup: { logo: LOGOS.unsw, name: 'BE GradEx 2026', nameFont: 'schibsted', detail: 'Computational Design Award, winner' },
@@ -98,7 +98,7 @@ export const PROJECTS: Project[] = [
     figCaption: 'Framework v1 — the practitioner and the system build one shared model of the workflow',
     tile: { src: '/images/negotiating-design-agency/framework.png', bg: '#0F0F0F', fg: '#F4F4F2' },
     page: {
-      lead: 'An agentic tool framework developed with practitioners inside a working AEC practice. Across three tools, correction moved upstream: from revising the output, to steering the process, to declaring intent at the outset.',
+      lead: 'An agentic tool framework developed in industry with practitioners from diverging workflows. It applies shared mental model theory to explore practitioner agency as complex workflows become further automated.',
       facts: [
         ['Year', '2026'],
         ['Type', 'Graduate project, action design research'],
