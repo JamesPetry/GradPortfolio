@@ -99,7 +99,10 @@ export function ImagePanel({ p, next }: PanelProps) {
             />
           </div>
           <div className="panel__text">
-            <p className="serif-lead s s-t1">{p.line}</p>
+            <div className="panel__head">
+              <Title lines={p.lines} className="ptitle" />
+              <p className="serif-lead s s-t1">{p.line}</p>
+            </div>
             <dl className="facts s s-t2">
               <dt className="label label--xs">Tools</dt>
               <dd>{p.tools}</dd>
@@ -122,7 +125,6 @@ export function ImagePanel({ p, next }: PanelProps) {
               </div>
             ) : null}
           </div>
-          <Title lines={p.lines} className="ptitle" />
         </div>
         <div className="panel__foot label s s-cap">
           <span>

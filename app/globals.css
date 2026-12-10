@@ -132,7 +132,7 @@ dd {
 
 .display {
   font-weight: 500;
-  line-height: 0.86;
+  line-height: 0.92;
   letter-spacing: -0.055em;
 }
 
@@ -766,10 +766,20 @@ dd {
 
 .panel__text {
   grid-row: 1;
-  align-self: start;
+  align-self: stretch;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Title and statement sit flush with the top of the image; facts and link settle to its bottom edge. */
+.panel__head {
   display: flex;
   flex-direction: column;
   gap: 28px;
+  margin-bottom: auto;
+  padding-bottom: 8px;
 }
 
 .panel--L .panel__text {
@@ -822,7 +832,7 @@ dd {
 .extras a {
   position: relative;
   display: block;
-  aspect-ratio: 5 / 4;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
   background: #241d22;
 }
@@ -832,26 +842,17 @@ dd {
 }
 
 .ptitle {
-  grid-row: 1;
-  align-self: end;
-  position: relative;
-  z-index: 2;
-  margin: 0 0 -0.12em;
-  font-size: clamp(64px, 8.4vw, 124px);
-  color: #fff;
-  mix-blend-mode: difference;
+  margin: -0.08em 0 0;
+  font-size: clamp(48px, 4.9vw, 76px);
+  text-wrap: balance;
 }
 
-.panel--L .ptitle {
-  grid-column: 5 / span 8;
-  justify-self: start;
-  text-align: left;
-}
-
-.panel--R .ptitle {
-  grid-column: 1 / span 8;
-  justify-self: end;
-  text-align: right;
+/* Two-line display titles need a full line so descenders (g, y) clear the ascenders below. */
+.ptitle,
+.titlerow h2,
+.pp__title,
+.next__title {
+  line-height: 1.02;
 }
 
 .panel__foot {
@@ -1822,20 +1823,17 @@ a.rec:hover {
   }
 
   .ptitle {
-    order: 2;
-    margin: -0.56em 0 0;
-    align-self: flex-start;
-    text-align: left;
-    font-size: 13.2vw;
+    font-size: 12.4vw;
   }
 
-  .panel--R .ptitle {
-    justify-self: auto;
-    text-align: left;
+  .panel__head {
+    gap: 20px;
+    margin-bottom: 0;
+    padding-bottom: 0;
   }
 
   .panel__text {
-    order: 3;
+    order: 2;
   }
 
   .titlerow {

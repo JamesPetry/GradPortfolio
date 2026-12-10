@@ -88,7 +88,7 @@ export const PROJECTS: Project[] = [
     kind: 'Graduate project — Agentic tooling',
     shortKind: 'Agentic tooling',
     year: '2026',
-    line: 'An agentic tool framework, built and tested with practitioners inside a working AEC firm. Across three tools, correction moved upstream: from fixing the output, to steering the process, to stating intent first.',
+    line: 'An agentic tool framework developed with practitioners inside a working AEC practice. Across three tools, correction moved upstream: from revising the output, to steering the process, to declaring intent at the outset.',
     tools: 'Grasshopper, Rhino, BIM, LLM orchestration, Python, React',
     context: 'Graduate project',
     lockup: { logo: LOGOS.unsw, name: 'BE GradEx 2026', nameFont: 'schibsted', detail: 'Computational Design Award, winner' },
@@ -96,7 +96,7 @@ export const PROJECTS: Project[] = [
     figCaption: 'Framework v1 — the practitioner and the system build one shared model of the workflow',
     tile: { src: '/images/negotiating-design-agency/framework.png', bg: '#0F0F0F', fg: '#F4F4F2' },
     page: {
-      lead: 'An agentic tool framework, built and tested with practitioners inside a working AEC firm. Across three tools, correction moved upstream: from fixing the output, to steering the process, to stating intent first.',
+      lead: 'An agentic tool framework developed with practitioners inside a working AEC practice. Across three tools, correction moved upstream: from revising the output, to steering the process, to declaring intent at the outset.',
       facts: [
         ['Year', '2026'],
         ['Type', 'Graduate project, action design research'],
@@ -129,7 +129,7 @@ export const PROJECTS: Project[] = [
     kind: 'Urban data — Network analysis',
     shortKind: 'Urban data',
     year: '2026',
-    line: 'Road networks read as graphs: find where traffic chokes, propose the fix, and prove it in simulation before anything is built.',
+    line: 'A network-analysis tool that reads a city’s roads as a graph, locates where congestion forms, and validates each proposed intervention in traffic simulation before anything is built.',
     tools: 'Python, OSM, TomTom, SUMO',
     context: 'Urban Data studio',
     lockup: { lead: 'Featured in', logo: LOGOS.dezeen },
@@ -139,7 +139,7 @@ export const PROJECTS: Project[] = [
     figCaption: 'The monitoring dashboard',
     tile: { src: '/images/congestion-intelligence/panel.jpg', bg: '#F2F2F0', fg: '#141414' },
     page: {
-      lead: 'Road networks read as graphs: find where traffic chokes, propose the fix, and prove it in simulation before anything is built.',
+      lead: 'A network-analysis tool that reads a city’s roads as a graph, locates where congestion forms, and validates each proposed intervention in traffic simulation before anything is built.',
       facts: [
         ['Year', '2026'],
         ['Role', 'Solo: proposal, data pipeline, machine learning, interface'],
@@ -179,7 +179,7 @@ export const PROJECTS: Project[] = [
     kind: 'Practice tool — Semantic search',
     shortKind: 'Practice tool',
     year: '2025',
-    line: 'Search a practice’s product library the way designers talk: by material, mood and colour. Palettes and 3D previews come straight out of the results.',
+    line: 'A search platform for an architectural practice’s product library, organised around how designers describe material, finish and colour, with palettes and 3D previews generated directly from the results.',
     tools: 'Python, Next.js, hybrid search, Meshy',
     context: 'Industry partner project',
     lockup: { lead: 'Built for', logo: { ...LOGOS.cox, w: 79, h: 20 } },
@@ -189,7 +189,7 @@ export const PROJECTS: Project[] = [
     figCaption: 'Search and palette view',
     tile: { src: '/images/product-aware/panel.jpg', bg: '#F2F2F0', fg: '#141414' },
     page: {
-      lead: 'Search a practice’s product library the way designers talk: by material, mood and colour. Palettes and 3D previews come straight out of the results.',
+      lead: 'A search platform for an architectural practice’s product library, organised around how designers describe material, finish and colour, with palettes and 3D previews generated directly from the results.',
       facts: [
         ['Year', '2025'],
         ['Duration', '4 months'],
@@ -240,7 +240,7 @@ export const PROJECTS: Project[] = [
     kind: 'Parametric urbanism',
     shortKind: 'Parametric urbanism',
     year: '2026',
-    line: 'Streets, parcels and massing generated in one parametric pass, then tested for access and visibility before a single building is drawn.',
+    line: 'A parametric urban-design workflow that generates streets, parcels and massing in a single pass, then evaluates access and visibility before any building is resolved.',
     tools: 'Grasshopper, DeCodingSpaces, Three.js',
     context: 'Dijkstra paths, ray-traced visibility',
     note: 'Grasshopper + web',
@@ -250,7 +250,7 @@ export const PROJECTS: Project[] = [
     figCaption: 'The planner interface',
     tile: { src: '/images/urban-envelope/panel.jpg', bg: '#F2F2F0', fg: '#141414' },
     page: {
-      lead: 'Streets, parcels and massing generated in one parametric pass, then tested for access and visibility before a single building is drawn.',
+      lead: 'A parametric urban-design workflow that generates streets, parcels and massing in a single pass, then evaluates access and visibility before any building is resolved.',
       facts: [
         ['Year', '2026'],
         ['Duration', '3 months'],
@@ -291,7 +291,7 @@ export const PROJECTS: Project[] = [
     kind: 'Material systems — Acoustics',
     shortKind: 'Material systems',
     year: '2026',
-    line: 'Recycled PET felt, folded into acoustic panels whose every fold was tuned by simulation, not guesswork.',
+    line: 'Acoustic panels folded from recycled PET felt, with the geometry of every fold calibrated through acoustic simulation.',
     tools: 'Grasshopper, Pachyderm, Python',
     context: 'Recycled PET felt',
     note: 'CODE3100',
@@ -301,7 +301,7 @@ export const PROJECTS: Project[] = [
     figCaption: 'Acoustic pressure field',
     tile: { src: '/images/feltform/panel.jpg', bg: '#F2F2F0', fg: '#141414' },
     page: {
-      lead: 'Recycled PET felt, folded into acoustic panels whose every fold was tuned by simulation, not guesswork.',
+      lead: 'Acoustic panels folded from recycled PET felt, with the geometry of every fold calibrated through acoustic simulation.',
       facts: [
         ['Year', '2026'],
         ['Course', 'UNSW CODE3100, conceptual design'],
@@ -345,7 +345,7 @@ export const PROJECTS: Project[] = [
     kind: 'Parametric redesign — Solar analysis',
     shortKind: 'Parametric redesign',
     year: '2024',
-    line: 'Vincent Callebaut’s twisting Taipei tower, rebuilt parametrically to find where solar panels earn their place. The answer: the outer roof edge of every floor.',
+    line: 'A parametric reconstruction of Vincent Callebaut’s Agora Garden tower in Taipei, used to locate where photovoltaics perform best: along the outer roof edge of each floor.',
     tools: 'Grasshopper, Rhino, Ladybug',
     context: 'Panels perform best on each floor’s outer roof edge',
     note: 'After Vincent Callebaut',
@@ -359,7 +359,7 @@ export const PROJECTS: Project[] = [
     ],
     tile: { src: '/images/agora-garden/panel.jpg', bg: '#F2F2F0', fg: '#141414' },
     page: {
-      lead: 'Vincent Callebaut’s twisting Taipei tower, rebuilt parametrically to find where solar panels earn their place. The answer: the outer roof edge of every floor.',
+      lead: 'A parametric reconstruction of Vincent Callebaut’s Agora Garden tower in Taipei, used to locate where photovoltaics perform best: along the outer roof edge of each floor.',
       facts: [
         ['Year', '2024'],
         ['Brief', 'Rebuild a landmark tower parametrically, then test it with environmental analysis'],
@@ -395,7 +395,7 @@ export const PROJECTS: Project[] = [
     kind: 'Fabrication — Habitat',
     shortKind: 'Fabrication',
     year: '2024',
-    line: 'A 3D-printed lattice that shelters the critically endangered Southern Corroboree Frog and grows moss back into the bogs it depends on.',
+    line: 'A 3D-printed lattice that shelters the critically endangered Southern Corroboree Frog while re-establishing the moss its bog habitat depends on.',
     tools: 'Grasshopper, Voronoi lattice, wood-PLA',
     context: 'Habitat protection and restoration',
     note: '3D printed',
@@ -405,7 +405,7 @@ export const PROJECTS: Project[] = [
     figCaption: 'Lattice module',
     tile: { src: '/images/vertimoss/panel.jpg', bg: '#F2F2F0', fg: '#141414' },
     page: {
-      lead: 'A 3D-printed lattice that shelters the critically endangered Southern Corroboree Frog and grows moss back into the bogs it depends on.',
+      lead: 'A 3D-printed lattice that shelters the critically endangered Southern Corroboree Frog while re-establishing the moss its bog habitat depends on.',
       facts: [
         ['Year', '2024'],
         ['Duration', '6 weeks'],
@@ -449,7 +449,7 @@ export const PROJECTS: Project[] = [
     kind: 'Speculative urbanism',
     shortKind: 'Speculative urbanism',
     year: '2023',
-    line: 'A near-future megacity designed to be impermanent, and the harder question beneath it: who checks the machines that build it?',
+    line: 'A speculative megacity conceived as impermanent, and the question beneath it: who verifies the work of the machines that build it?',
     tools: 'Speculative fiction, worldbuilding',
     context: 'Agentic conceptual city design',
     lockup: { logo: LOGOS.unsw, name: 'Luminocity 2023', nameFont: 'schibsted' },
@@ -457,7 +457,7 @@ export const PROJECTS: Project[] = [
     figCaption: 'Luminocity 2023',
     tile: { bg: '#E9E9E6', fg: '#141414', line: 'A city built to be impermanent' },
     page: {
-      lead: 'A near-future megacity designed to be impermanent, and the harder question beneath it: who checks the machines that build it?',
+      lead: 'A speculative megacity conceived as impermanent, and the question beneath it: who verifies the work of the machines that build it?',
       facts: [
         ['Year', '2023'],
         ['Type', 'Speculative fiction and worldbuilding'],
