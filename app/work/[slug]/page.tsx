@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -75,7 +76,6 @@ export default async function ProjectPage({ params }: Props) {
   const next = PROJECTS[(i + 1) % PROJECTS.length];
   const { page } = p;
   const isFramework = p.variant === 'framework';
-  const tall = page.hero ? page.hero.h > page.hero.w : false;
 
   // Gallery: landscape images span the full width; the rest pair up, and if one
   // would be left over, the first of them spans the width instead.
@@ -130,7 +130,10 @@ export default async function ProjectPage({ params }: Props) {
         </dl>
 
         {page.hero ? (
-          <div className={`pp__hero fade${tall ? ' pp__hero--tall' : ''}`} style={{ animationDelay: '640ms' }}>
+          <div
+            className="pp__hero fade"
+            style={{ animationDelay: '640ms', '--ar': page.hero.w / page.hero.h } as React.CSSProperties}
+          >
             <Figure img={page.hero} n={`${p.n}.1`} wide />
           </div>
         ) : null}

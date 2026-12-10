@@ -1270,8 +1270,10 @@ a.rec:hover {
   grid-column: 1 / -1;
 }
 
-.pp__hero--tall {
-  grid-column: 3 / span 8;
+/* Size the hero so the whole image and its caption fit on one screen. */
+.pp__hero .fig {
+  width: min(100%, calc((100svh - 190px) * var(--ar, 1.5)));
+  margin-inline: auto;
 }
 
 .frame {
