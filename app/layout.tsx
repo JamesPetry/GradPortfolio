@@ -1,11 +1,11 @@
 import type { Metadata, Viewport } from 'next';
-import { Hanken_Grotesk, Instrument_Serif, Inter, Schibsted_Grotesk } from 'next/font/google';
+import { Hanken_Grotesk, Inter, Schibsted_Grotesk, Spectral } from 'next/font/google';
 import { SiteHeader } from '@/components/SiteHeader';
 import { SITE } from '@/lib/content';
 import './globals.css';
 
 const inter = Inter({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-inter', display: 'swap' });
-const serif = Instrument_Serif({ subsets: ['latin'], weight: '400', variable: '--font-serif', display: 'swap' });
+const serif = Spectral({ subsets: ['latin'], weight: '300', variable: '--font-serif', display: 'swap' });
 const hanken = Hanken_Grotesk({ subsets: ['latin'], weight: '700', variable: '--font-hanken', display: 'swap' });
 const schibsted = Schibsted_Grotesk({ subsets: ['latin'], weight: '700', variable: '--font-schibsted', display: 'swap' });
 
