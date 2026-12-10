@@ -1,6 +1,6 @@
 // All site copy and data lives here. Edit this file to change text, links or images.
 
-export type Img = { src: string; w: number; h: number; alt: string; caption?: string };
+export type Img = { src: string; w: number; h: number; alt: string; caption?: string; /** Span the full gallery width. */ wide?: boolean };
 
 export type Logo = {
   src: string;
@@ -53,6 +53,8 @@ export type Project = {
     gallery?: Img[];
     video?: { src: string; caption: string; w: number; h: number };
     quote?: string;
+    /** A row of small studies, shown after the opening sections. */
+    studies?: { label: string; items: Img[] };
   };
 };
 
@@ -372,6 +374,7 @@ export const PROJECTS: Project[] = [
           label: 'The model',
           body: [
             'Vincent Callebaut’s Agora Garden in Taipei, rebuilt from scratch in Grasshopper: its twisting stacked floors, planted terraces and triangulated core.',
+            'Every floor plate is driven by parameters rather than drawn, so the same definition can be pushed into variations, such as a tighter twist, without remodelling the tower.',
           ],
         },
         {
@@ -382,9 +385,21 @@ export const PROJECTS: Project[] = [
         },
       ],
       gallery: [
+        { src: '/images/agora-garden/crown.jpg', w: 1920, h: 1080, alt: 'The tower’s crown: a triangulated steel core rising above stepped, planted terraces', caption: 'The crown and planted terraces' },
         { src: '/images/agora-garden/radiation-floors.png', w: 783, h: 626, alt: 'Annual solar radiation on each floor slab, highest along the outer roof edges', caption: 'Radiation by floor, kWh/m²' },
         { src: '/images/agora-garden/radiation-plan.png', w: 753, h: 634, alt: 'Annual solar radiation on the tower in plan', caption: 'Radiation in plan, Taipei, full year' },
+        { src: '/images/agora-garden/dusk.jpg', w: 1440, h: 1800, alt: 'The rebuilt tower at dusk against a dark blue sky', caption: 'At dusk' },
+        { src: '/images/agora-garden/crown-haze.jpg', w: 864, h: 1080, alt: 'Looking up at the curved terraces and diagrid of the upper floors', caption: 'Terraces and diagrid' },
       ],
+      studies: {
+        label: 'The parametric model',
+        items: [
+          { src: '/images/agora-garden/study-massing.jpg', w: 1377, h: 814, alt: 'White massing model of the tower’s stacked, rotating floor plates', caption: 'Massing' },
+          { src: '/images/agora-garden/study-structure.jpg', w: 1377, h: 814, alt: 'Wireframe of the floor-plate structure in green', caption: 'Floor-plate structure' },
+          { src: '/images/agora-garden/study-twist.jpg', w: 1377, h: 814, alt: 'A variation of the tower with a much tighter twist', caption: 'Variation: tighter twist' },
+          { src: '/images/agora-garden/study-twist-structure.jpg', w: 1377, h: 814, alt: 'Wireframe of the twisted variation in red', caption: 'Variation, structure' },
+        ],
+      },
     },
   },
   {
@@ -424,12 +439,14 @@ export const PROJECTS: Project[] = [
           label: 'The habitat',
           body: [
             'VertiMoss is a parametric, 3D-printable habitat module. A customisable Voronoi lattice forms natural hollows and textured surfaces that hold moisture, grow sphagnum moss and give the frogs sheltered refuges from heat and predators.',
+            'The lattice’s topology follows a sphagnum bog’s hills and hollows, so it holds peat and soil against erosion while the Voronoi pattern keeps it structurally sound. Sphagnum holds up to twenty times its weight in water; the perforated, textured print gives it something to anchor to, keeping the microclimate inside stable and humid.',
           ],
         },
         {
           label: 'Deployment',
           body: [
             'Printed in biodegradable wood-PLA, each module blends into the landscape and supports moss growth over the long term. It is low-cost and quick to make, so modules can be laid out across terrain to grow bog networks back and support the species’ recovery.',
+            'Once placed, a module needs no maintenance, so the bog around it is left undisturbed. Printing leaves no offcuts, and the material is plant-derived.',
           ],
         },
       ],
@@ -438,6 +455,11 @@ export const PROJECTS: Project[] = [
         { src: '/images/vertimoss/in-landscape.jpg', w: 1920, h: 1920, alt: 'A VertiMoss module placed in rocky alpine terrain', caption: 'In the landscape' },
         { src: '/images/vertimoss/lattice-bare.jpg', w: 1920, h: 1920, alt: 'The bare printed lattice before moss growth', caption: 'The printed lattice' },
         { src: '/images/vertimoss/lattice-detail.jpg', w: 1920, h: 1920, alt: 'Close-up of the textured lattice surface', caption: 'Surface detail' },
+        { src: '/images/vertimoss/lattice-side.jpg', w: 1920, h: 1920, alt: 'The bare lattice from a low angle, showing the perforated surface of each strut', caption: 'Perforated struts, from low' },
+        { src: '/images/vertimoss/moss-dark.jpg', w: 1920, h: 1920, alt: 'Render of a module fully covered in moss', caption: 'Moss established across the lattice' },
+        { src: '/images/vertimoss/booklet.jpg', w: 2400, h: 1600, alt: 'The 3D-printed lattice module resting on the printed VertiMoss Habitat project booklet', caption: 'The printed module and project booklet', wide: true },
+        { src: '/images/vertimoss/booklet-features.jpg', w: 1200, h: 1800, alt: 'Booklet spread titled Features: water retention, human interaction, frog interaction, mimics natural terrain, increased biodiversity, eco-friendly materials', caption: 'Booklet: features' },
+        { src: '/images/vertimoss/booklet-drawings.jpg', w: 1200, h: 1800, alt: 'Booklet spreads with technical drawings of the lattice and the features page', caption: 'Booklet: technical drawings' },
       ],
     },
   },

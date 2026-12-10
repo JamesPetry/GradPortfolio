@@ -1390,6 +1390,17 @@ a.rec:hover {
   grid-column: 1 / -1;
 }
 
+.studies {
+  grid-column: 4 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+.frame--white {
+  background: #fff;
+}
+
 .pp__note {
   grid-column: 4 / span 7;
   padding: 18px 20px;
@@ -1693,6 +1704,12 @@ a.rec:hover {
    ========================================================================== */
 
 @media (max-width: 760px) {
+  .studies {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+  }
+
   :root {
     --pad: 20px;
     --gap: 16px;

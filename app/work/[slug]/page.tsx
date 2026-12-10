@@ -77,6 +77,15 @@ export default async function ProjectPage({ params }: Props) {
   const isFramework = p.variant === 'framework';
   const tall = page.hero ? page.hero.h > page.hero.w : false;
 
+  // Gallery: landscape images span the full width; the rest pair up, and if one
+  // would be left over, the first of them spans the width instead.
+  const isWide = (g: Img) => g.wide ?? g.w / g.h > 1.6;
+  const paired = (page.gallery ?? []).filter((g) => !isWide(g));
+  const gallery = (page.gallery ?? []).map((img) => ({
+    img,
+    wide: isWide(img) || (paired.length % 2 === 1 && img === paired[0]),
+  }));
+
   // Sections render in order; the framework diagram and steps sit after the first two.
   const [first, second, ...rest] = page.sections;
 
@@ -146,6 +155,22 @@ export default async function ProjectPage({ params }: Props) {
           </section>
         ))}
 
+        {page.studies ? (
+          <section className="pp__section grid reveal" aria-label={page.studies.label}>
+            <h2 className="label">{page.studies.label}</h2>
+            <div className="studies">
+              {page.studies.items.map((img) => (
+                <figure className="fig" key={img.src}>
+                  <div className="frame frame--white">
+                    <Image src={img.src} alt={img.alt} width={img.w} height={img.h} sizes="(max-width: 760px) 50vw, 23vw" />
+                  </div>
+                  <figcaption className="label">{img.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
         {isFramework ? (
           <>
             <Steps steps={FRAMEWORK_STEPS} label="Where correction happens" />
@@ -171,15 +196,10 @@ export default async function ProjectPage({ params }: Props) {
           </figure>
         ) : null}
 
-        {page.gallery?.length ? (
+        {gallery.length ? (
           <div className="gallery">
-            {page.gallery.map((g, gi) => (
-              <Figure
-                key={g.src}
-                img={g}
-                n={`${p.n}.${gi + 2}`}
-                wide={g.w / g.h > 1.6 || (page.gallery!.length % 2 === 1 && gi === 0)}
-              />
+            {gallery.map(({ img, wide }, gi) => (
+              <Figure key={img.src} img={img} n={`${p.n}.${gi + 2}`} wide={wide} />
             ))}
           </div>
         ) : null}
