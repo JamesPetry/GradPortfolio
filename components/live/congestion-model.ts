@@ -63,12 +63,14 @@ function mulberry32(seed: number) {
 const slow = (x: number) => 1 + 1.4 * x * Math.sqrt(x) / (1 + 0.35 * Math.sqrt(x));
 const speed = (e: Edge) => V0 / slow(e.load / e.cap);
 
-export function makeWorld(phone: boolean): World {
-  const W = phone ? 800 : 1600;
-  const H = phone ? 1040 : 760;
-  const rnd = mulberry32(phone ? 11 : 7);
+export type WorldOptions = { W?: number; H?: number; seed?: number; sp?: number; rate?: number };
+
+export function makeWorld(phone: boolean, opt: WorldOptions = {}): World {
+  const W = opt.W ?? (phone ? 800 : 1600);
+  const H = opt.H ?? (phone ? 1040 : 760);
+  const rnd = mulberry32(opt.seed ?? (phone ? 11 : 7));
   const pad = 30;
-  const sp = phone ? 92 : 84;
+  const sp = opt.sp ?? (phone ? 92 : 84);
   const C = Math.round((W - 2 * pad) / sp) + 1;
   const R = Math.round((H - 2 * pad) / sp) + 1;
   const sx = (W - 2 * pad) / (C - 1);
@@ -184,7 +186,7 @@ export function makeWorld(phone: boolean): World {
     lastCost: -1,
     spd: 0,
     baseline: null,
-    rate: phone ? 23 : 22,
+    rate: opt.rate ?? (phone ? 23 : 22),
     owed: 0,
     fixes: 0,
     rnd,

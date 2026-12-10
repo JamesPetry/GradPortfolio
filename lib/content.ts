@@ -153,7 +153,7 @@ export const PROJECTS: Project[] = [
       ],
       live: {
         kind: 'congestion',
-        caption: 'Fig. 02.0 — Live model: a simplified version of the tool’s logic. Streets slow as they near capacity. Widen a red street, or build a new crossing over the river, and watch traffic re-route.',
+        caption: 'Fig. 02.0 — Illustrative: a mock of the agent’s workflow on a simulated network. The agent finds the hotspots and drafts the brief; the planner decides.',
       },
       hero: { src: '/images/congestion-intelligence/dashboard.jpg', w: 1920, h: 1317, alt: 'The Congestion Intelligence dashboard on a monitor, with a study area over Hurstville, Penshurst and Mortdale in Sydney', caption: 'The dashboard, with a study area over Hurstville, Penshurst and Mortdale' },
       sections: [

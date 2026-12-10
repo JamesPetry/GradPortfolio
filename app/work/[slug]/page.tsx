@@ -6,7 +6,8 @@ import { notFound } from 'next/navigation';
 import { Contact } from '@/components/Contact';
 import { FrameworkDiagram } from '@/components/FrameworkDiagram';
 import { Lockup } from '@/components/Panels';
-import { CongestionLive } from '@/components/live/CongestionLive';
+import { CongestionStory } from '@/components/live/CongestionStory';
+import { storyData } from '@/components/live/story-data';
 import { FRAMEWORK_STAGES, FRAMEWORK_STEPS, PROJECTS, projectBySlug, type Img, type Step } from '@/lib/content';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -139,7 +140,7 @@ export default async function ProjectPage({ params }: Props) {
           </div>
         ) : null}
 
-        {page.live?.kind === 'congestion' ? <CongestionLive caption={page.live.caption} /> : null}
+        {page.live?.kind === 'congestion' ? <CongestionStory data={storyData()} caption={page.live.caption} /> : null}
 
         {isFramework ? (
           <div className="pp__night on-night grid reveal">
