@@ -55,6 +55,8 @@ export type Project = {
     quote?: string;
     /** A row of small studies, shown after the opening sections. */
     studies?: { label: string; items: Img[] };
+    /** An interactive model of the project's logic, shown after the hero. */
+    live?: { kind: 'congestion'; caption: string };
   };
 };
 
@@ -149,6 +151,10 @@ export const PROJECTS: Project[] = [
         ['Tools', 'Python, OpenStreetMap, TomTom Traffic Flow, SUMO, graph analysis, machine learning'],
         ['Recognition', 'Featured in Dezeen'],
       ],
+      live: {
+        kind: 'congestion',
+        caption: 'Fig. 02.0 — Live model: a simplified version of the tool’s logic. Streets slow as they near capacity. Widen a red street, or build a new crossing over the river, and watch traffic re-route.',
+      },
       hero: { src: '/images/congestion-intelligence/dashboard.jpg', w: 1920, h: 1317, alt: 'The Congestion Intelligence dashboard on a monitor, with a study area over Hurstville, Penshurst and Mortdale in Sydney', caption: 'The dashboard, with a study area over Hurstville, Penshurst and Mortdale' },
       sections: [
         {
